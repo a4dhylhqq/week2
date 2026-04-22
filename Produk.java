@@ -1,4 +1,3 @@
-package base;
 public class Produk {
     private String nama; //hanya bisa diakses dalam class produk
     String kategori; //default - hanya bisa diakses dalam package toko
