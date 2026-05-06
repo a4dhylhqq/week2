@@ -40,17 +40,13 @@ public class Produk {
             return;
         }
         stok -= jumlahBeli;
-        System.out.println(" Beli ")
+        System.out.println(" Beli " + nama + "x" + jumlahBeli + " = Rp" + hitungTotalHarga(jumlahBeli)+ " | Sisa stok: " + stok);
     }
 
-    public void tampilInfo() {
-        //semua atribut bisa diakses di sini - kita masih di dalam class produk
-        System.out.println("produk   :"+nama);
-        System.out.println("kategori :"+kategori);
-        System.out.println("harga    : Rp"+harga);
-        System.out.println("stok     :"+stok);
-        System.out.println("---------------");
-    }
+    public abstract void tampilInfo();
+
+    public abstract double hitungPajak(double harga);
+    
 
 
 }
