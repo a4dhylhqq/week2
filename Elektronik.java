@@ -38,18 +38,5 @@ public class Elektronik extends Produk {
     public double hitungPajak(double harga){
         return harga * 0.20;
     }
-        public void tampilkanData(){
-            super.tampilInfo();
-            System.out.println("Masa Expired: " + garansi + "Hari");
-
-        }
-
-        public void setGaransi(int garansi) {
-            if(garansi <= 0){
-                System.out.println("Masa Expired Tidak Boleh Negatif");
-            }else{
-                this.garansi = garansi;
-            }
-        }
-    
+        
 }
