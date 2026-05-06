@@ -20,11 +20,24 @@ public class Elektronik extends Produk {
 
     @Override
     public void  tampilInfo(){
-        System.out.println();
-        System.out.println();
-        System.out.println();
-        System.out.println();
-        System.out.println();
+        System.out.println("[ELEKTRONIK]");
+        System.out.println("Nama : " + getNama());
+        System.out.println("Merek : " + merek);
+        System.out.println("Garansi :" + garansiTahun + "tahun");
+        System.out.println("--------");
+
+    }
+    public double hitungDiskon(int jumlahBeli, double persenPajak) {
+        return hitungTotalHarga(jumlahBeli) * hitungPajak(jumlahBeli);
+    }
+    
+    public double hitungDiskon(int jumlahBeli){
+        return hitungTotalHarga(jumlahBeli) + hitungPajak(jumlahBeli);
+    }
+
+    @Override
+    public double hitungPajak(double harga){
+        return harga * 0.20;
     }
         public void tampilkanData(){
             super.tampilInfo();
