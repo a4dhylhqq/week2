@@ -17,7 +17,6 @@ public class Elektronik extends Produk {
         return garansiTahun;
     }
 
-
     @Override
     public void  tampilInfo(){
         System.out.println("[ELEKTRONIK]");
