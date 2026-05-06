@@ -1,5 +1,7 @@
 public class Makanan extends Produk {
     private int expired;
+    private String Kedaluwarsa;
+    private String kategori;
     public Makanan(String nama,  double harga, int stok) {
         super(nama,  harga, stok);
         this.expired = expired; 
