@@ -1,12 +1,10 @@
 public class Produk {
-    private String nama; //hanya bisa diakses dalam class produk
-    String kategori; //default - hanya bisa diakses dalam package toko
-    private double harga; // bisa diakses subclass meskipun beda package
-    private int stok; // bisa diakses dari mana saja 
-
-    public Produk(String nama, String kategori, double harga, int stok) {
+    private String nama; 
+    private double harga; 
+    private int stok;  
+ 
+    public Produk(String nama, double harga, int stok) {
         this.nama = nama;
-        this.kategori = kategori;
         this.harga = harga;
         this.stok = stok;
     }
@@ -26,6 +24,23 @@ public class Produk {
     }
     public void setStok(int stok){
         this.stok = stok;
+    }
+
+    public double hitungTotalHarga(int jumlahBeli) {
+        return harga * jumlahBeli;
+    }
+
+    public void beli(int jumlahBeli) {
+        if (jumlahBeli <= 0) {
+            System.out.println("jumlah beli harus lebih dari 0!");
+            return;
+        }
+        if (jumlahBeli > stok){
+            System.out.println(" Stok " + nama + " tidak cukup! Tersusa: " + stok);
+            return;
+        }
+        stok -= jumlahBeli;
+        System.out.println(" Beli ")
     }
 
     public void tampilInfo() {
